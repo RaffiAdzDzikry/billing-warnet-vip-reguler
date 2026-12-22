@@ -27,6 +27,3 @@ go run main.go
 
 ## Mata Kuliah
 Berpikir Komputasional dan Pengenalan Pemrograman — Prodi S1 Teknologi Informasi, TA 2026/2027 Semester Ganjil
-
-## Mata Kuliah
-Berpikir Komputasional dan Pengenalan Pemrograman — Prodi S1 Teknologi Informasi, TA 2026/2027 Semester Ganjil
