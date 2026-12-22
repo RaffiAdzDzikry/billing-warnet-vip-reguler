@@ -1,29 +1,23 @@
-# Billing Warnet VIP dan Reguler (hitungBiayaPC)
+# Billing Warnet VIP dan Reguler (`hitungBiayaPC`)
 
-Program CLI (command-line interface) berbasis Bahasa Go untuk menghitung total biaya penyewaan komputer (PC) warnet berdasarkan jenis layanan dan durasi pemakaian.
+Aplikasi berbasis *command-line interface* (CLI) yang ditulis menggunakan bahasa Go untuk menghitung total biaya penyewaan komputer (PC) warnet berdasarkan kategori layanan dan durasi penggunaan. Repositori ini disusun untuk memenuhi tugas BKPP Kelompok 10 (kelas `BS1IT-50-REG-03`).
 
-## Deskripsi
-Aplikasi ini menyediakan dua kategori PC dengan tarif per jam berbeda:
-- **Reguler** (kode tier `R`) — Rp5.500/jam
-- **VIP** (kode tier `V`) — Rp8.500/jam
+## Tarif Layanan
+Program menyediakan dua kategori PC dengan tarif per jam sebagai berikut:
 
-Program melakukan validasi input untuk:
-- Jenis PC (hanya menerima `reguler`/`REGULER` atau `vip`/`VIP`)
-- Durasi sewa (harus lebih dari 0 jam)
-- Konfirmasi ulang perhitungan (`y`/`Y` atau `n`/`N`)
+- **Reguler** (kode `R`): Rp5.500/jam
+- **VIP** (kode `V`): Rp8.500/jam
 
-Hasil perhitungan ditampilkan dalam bentuk slip billing terformat.
+## Validasi Masukan
+Untuk menjaga keakuratan perhitungan, program menerapkan validasi masukan pada beberapa tahap:
+
+- **Jenis PC**: hanya menerima nilai `reguler`/`REGULER` atau `vip`/`VIP`.
+- **Durasi sewa**: harus bernilai lebih besar dari `0` jam.
+- **Konfirmasi perhitungan ulang**: menerima pilihan `y`/`Y` untuk mengulang proses atau `n`/`N` untuk mengakhiri program.
 
 ## Cara Menjalankan
-Pastikan Go sudah terinstall, lalu jalankan:
-
-```bash
-go run main.go
-```
-
-## Anggota Kelompok
-- Raffi Adz Dzikry
-- Magasa Dhariel Satria Nararya
-
-## Mata Kuliah
-Berpikir Komputasional dan Pengenalan Pemrograman — Prodi S1 Teknologi Informasi, TA 2026/2027 Semester Ganjil
+1. Pastikan Go telah terpasang pada sistem.
+2. Masuk ke direktori repositori proyek.
+3. Jalankan berkas utama melalui terminal:
+   ```bash
+   go run main.go
