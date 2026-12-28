@@ -1,23 +1,49 @@
-# Billing Warnet VIP dan Reguler (`hitungBiayaPC`)
+# Billing Warnet VIP dan Reguler
 
-Aplikasi berbasis *command-line interface* (CLI) yang ditulis menggunakan bahasa Go untuk menghitung total biaya penyewaan komputer (PC) warnet berdasarkan kategori layanan dan durasi penggunaan. Repositori ini disusun untuk memenuhi tugas BKPP Kelompok 10 (kelas `BS1IT-50-REG-03`).
+Program berbasis teks dalam bahasa Go untuk menghitung biaya sewa PC di warnet. Dibuat untuk Tugas Proyek mata kuliah Berpikir Komputasional dan Pengenalan Pemrograman, S1 Teknologi Informasi, Telkom University.
 
-## Tarif Layanan
-Program menyediakan dua kategori PC dengan tarif per jam sebagai berikut:
+## Anggota
 
-- **Reguler** (kode `R`): Rp5.500/jam
-- **VIP** (kode `V`): Rp8.500/jam
+- Raffi Adz Dzikry (103032600102)
+- Magasa Dhariel Satria Nararya (103032600082)
+- Kelas BS1IT-50-REG-03
 
-## Validasi Masukan
-Untuk menjaga keakuratan perhitungan, program menerapkan validasi masukan pada beberapa tahap:
+## Tarif
 
-- **Jenis PC**: hanya menerima nilai `reguler`/`REGULER` atau `vip`/`VIP`.
-- **Durasi sewa**: harus bernilai lebih besar dari `0` jam.
-- **Konfirmasi perhitungan ulang**: menerima pilihan `y`/`Y` untuk mengulang proses atau `n`/`N` untuk mengakhiri program.
+- Reguler (kode R): Rp5.500 per jam
+- VIP (kode V): Rp8.500 per jam
+
+## Fitur
+
+- Menghitung total biaya dan mencetak slip billing.
+- Jenis PC hanya menerima `reguler`, `REGULER`, `vip`, atau `VIP`.
+- Durasi harus bilangan bulat lebih dari 0.
+- Bisa menghitung transaksi berikutnya tanpa menjalankan ulang program.
 
 ## Cara Menjalankan
-1. Pastikan Go telah terpasang pada sistem.
-2. Masuk ke direktori repositori proyek.
-3. Jalankan berkas utama melalui terminal:
-   ```bash
-   go run main.go
+
+```bash
+go run main.go
+```
+
+## Contoh
+
+```
+Masukkan jenis PC (reguler/vip): vip
+Masukkan durasi (jam, minimal 1): 3
+==========================================
+             SLIP BILLING WARNET          
+==========================================
+Kode Tier      : V
+Jenis PC       : vip
+Status VIP     : true
+------------------------------------------
+Tarif / Jam    : Rp 8500
+Durasi         : 3 jam
+------------------------------------------
+TOTAL BIAYA    : Rp 25500
+==========================================
+
+Hitung lagi? (y/n): n
+Program selesai
+```
