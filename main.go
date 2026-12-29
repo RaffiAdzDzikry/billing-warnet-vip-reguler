@@ -44,7 +44,7 @@ func main() {
             if durasi > 0 && float64(durasi) == angka {
                 break
             }
-            fmt.Println("Durasi harus bilangan bulat dan lebih dari 0!")
+            fmt.Println("Durasi harus bilangan bulat lebih dari 0!")
         }
 
         total = float64(durasi) * tarifPerjam
